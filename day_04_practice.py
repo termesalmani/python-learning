@@ -19,4 +19,8 @@
 #print("First name:",(first))
 #print("Last name:",(last))
 
-#
+#Age Calculator
+age = int(input("How old are you?"))
+x = age + 5
+print("Your age:",age)
+print("In five years:",x)
